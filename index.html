@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BON-ARC | Architects &amp; Urban Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="drafting-grid" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <!-- Editable Logo: change data-logo-src or BONARC_CONFIG.logoSrc in js/main.js -->
+      <a href="#top" class="brand-link" id="brandLink" data-logo-src="assets/BON-ARC Company Profile_Logo_Main.png" aria-label="BON-ARC Home">
+        <img id="headerLogo" class="brand-logo" src="assets/BON-ARC Company Profile_Logo_Main.png" alt="BON-ARC Architects &amp; Urban Designs Logo" />
+        <span class="brand-fallback">BON-ARC</span>
+      </a>
+
+      <a class="nav-meta" href="tel:+27766092576">+27 (0)76 609 2576</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#practice">Practice</a></li>
+          <li><a href="#contact">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Slider -->
+    <section class="hero" aria-label="Featured Architectural Works">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-rail">
+          <div class="slide-counter" id="slideCounter">01<span>/ 04</span></div>
+          <div class="vertical-tag">ARCHITECTURAL STUDIO</div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-controls">
+            <button type="button" id="prevSlide">&larr; Prev</button>
+            <button type="button" id="nextSlide">Next &rarr;</button>
+          </div>
+          <h1 id="heroTitle">Newtown Student Accommodation</h1>
+          <p id="heroDesc">Multi-storey urban residential and student living design delivered with integrated structural and spatial planning.</p>
+          <a href="#projects" class="btn-gold">Look More &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Specialisation -->
+    <section id="about">
+      <div class="container">
+        <div class="section-eyebrow">About <strong>BON-ARC</strong></div>
+        <div class="about-grid">
+          <div class="about-lead">
+            <h2>We turn ideas into built works</h2>
+            <p>Established in 2012, BON-ARC Architectural Designs delivers creative, holistic, and intelligent architecture across South Africa—from inception through to final handover.</p>
+            <p>100% P.D.I. owned practice backed by a multidisciplinary team of architects, technologists, technicians, and administrative specialists.</p>
+          </div>
+
+          <div class="about-services">
+            <p>Our core fields of specialisation:</p>
+            <ul class="spec-list">
+              <li><span class="spec-icon">A</span> Architectural Design</li>
+              <li><span class="spec-icon">I</span> Interior Design</li>
+              <li><span class="spec-icon">U</span> Urban Design &amp; Planning</li>
+              <li><span class="spec-icon">P</span> Project Management</li>
+            </ul>
+          </div>
+
+          <div class="about-media">
+            <img id="aboutImage" src="assets/Arch_011.jpg" alt="Benmore Gardens House architectural perspective" />
+            <p class="about-caption">22 Donald Street, Chrisville, Johannesburg South &bull; 100% P.D.I. Owned</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Portfolio -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-eyebrow">Our <strong>Projects</strong></div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by typology">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="civic">Civic &amp; Education</button>
+          <button class="filter-btn" data-filter="hospitality">Hospitality &amp; Leisure</button>
+          <button class="filter-btn" data-filter="mixed-use">Mixed-Use &amp; Industrial</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Track Record -->
+    <section id="practice">
+      <div class="container track-record">
+        <div class="years-stat">
+          <div class="years-number" id="yearsNumber">14</div>
+          <div class="years-label">Years of architectural practice since 2012</div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-box">
+            <h3>Timelessness</h3>
+            <p>Enduring architectural quality grounded in sound proportion and context.</p>
+          </div>
+          <div class="pillar-box">
+            <h3>Appeal</h3>
+            <p>Spatial clarity and rhythm that stimulate human engagement.</p>
+          </div>
+          <div class="pillar-box">
+            <h3>Integrity</h3>
+            <p>Sensible, honest material selection and detailing.</p>
+          </div>
+          <div class="pillar-box">
+            <h3>Comfort</h3>
+            <p>Functional, sustainable environments for public and private clients.</p>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-gold">Work Together</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-eyebrow">Get in <strong>Touch</strong></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a href="tel:+27766092576">Tel: +27 (0)76 609 2576</a>
+            <a href="tel:+27815998404">Mobile: +27 (0)81 599 8404</a>
+            <a href="mailto:archie@bon-arc.co.za">archie@bon-arc.co.za</a>
+            <a href="mailto:bonarc6@gmail.com">bonarc6@gmail.com</a>
+            <p>22 Donald Street, Chrisville, Johannesburg South</p>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <input type="text" name="name" placeholder="Name" required />
+              </div>
+              <div class="form-field">
+                <input type="text" name="phone" placeholder="Phone" />
+              </div>
+              <div class="form-field">
+                <input type="email" name="email" placeholder="Email" required />
+              </div>
+              <div class="form-field">
+                <input type="text" name="company" placeholder="Company / Organisation" />
+              </div>
+              <div class="form-field full">
+                <textarea name="message" rows="3" placeholder="Project scope or inquiry" required></textarea>
+              </div>
+            </div>
+            <div style="margin-top: 22px;">
+              <button type="submit" class="btn-gold">Send &rarr;</button>
+            </div>
+            <div class="form-status" id="formStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img id="footerLogo" class="footer-logo" src="assets/BON-ARC Company Profile_Logo_Main.png" alt="BON-ARC Logo" />
+      <p>BON-ARC Architects &amp; Urban Designs &bull; Established 2012 &bull; www.bon-arc.co.za</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <img id="modalImage" src="" alt="" />
+      <div class="modal-body">
+        <div class="modal-top">
+          <h3 id="modalTitle" class="modal-title"></h3>
+          <button type="button" class="modal-close" id="closeModal">Close &times;</button>
+        </div>
+        <p id="modalCategory" class="modal-category"></p>
+        <p id="modalSummary" class="modal-summary"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
